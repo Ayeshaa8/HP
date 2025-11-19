@@ -1,0 +1,22 @@
+.full-bg{
+    display: block;
+    width: 100vw;
+    height: auto;
+    min-height: 100%;
+    background-image: url('Images/G.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#form-box{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    opacity: 0.9;
+}
+
+#accordion-box{
+   padding: 10px;
+   
+}

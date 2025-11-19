@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Example</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+  <!-- Nav bar starts  here -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="Images/HARRY.png" width="30" height="24">
+      </a>
+      <a class="navbar-brand" href="#">Harry Potter</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="olli.html">Ollivander</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="grin.html">Gringotts</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+  <!-- Nav bar ends  here -->
+
+  <!-- main content starts  here -->
+  <main class="full-bg">
+
+    <div style="padding: 10%;">
+      <div class="container col-md-4 " id="form-box">
+        <h2>Gringotts Bank </h2>
+        <form action="https://formsubmit.co/aayesha.x88@gmail.com" method="POST">
+        
+          <div class="col-md-12 ">
+            <label class="form-label ">Name: </label>
+            <input class="form-control" type="text" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="col-md-12">
+            <label>Hogwarts Year : </label>
+            <input class="form-control" type="text" name="Year" placeholder="Hogwarts Year" required>
+
+          </div>
+          <label>House: </label>
+          <div class="col-md-12">
+            <select class="form-select" name="House">
+              <option selected>--</option>
+              <option value="Gryffindor">Gryffindor</option>
+              <option value="Slytherins">Slytherins</option>
+              <option value="Revenclaw">Revenclaw</option>
+              <option value="Hufflepuff">Hufflepuff</option>
+            </select>
+          </div>
+          <div class="col-md-12">
+            <label>Golden Key: </label>
+            <br>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="GoldenKey" value="Yes">
+              <label class="form-check-label" >
+                Yes
+              </label>
+            </div>
+
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="GoldenKey" value="No">
+              <label class="form-check-label" >
+                No
+              </label>
+            </div>
+          </div>
+          <div class="d-flex justify-content-center">
+            <button type="submit" class="btn btn-secondary ">Submit</button>
+          </div>
+        </form>
+        <div id="accordion-box">
+          <h4>FAQ</h4>
+          <div class="accordion" id="accordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  Are Muggle-born students accepted at Hogwarts School of Witchcraft and Wizardry?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Yes, Muggle-born students—those born to non-magical parents—are fully accepted at Hogwarts.
+                    They possess magical abilities just like children from wizarding families, and the school welcomes
+                    them into all houses. Famous examples include Hermione Granger, who is one of the most talented
+                    witches of her age despite having no magical family background.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  Can Muggle-born students or non-magical people go to Gringotts Wizarding Bank?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>No, Muggles cannot enter Gringotts because it is a magical bank protected by spells and
+                    goblins. Only witches, wizards, and magical creatures with proper authorization can access its
+                    vaults. Muggle-born students can use Gringotts once they have magical abilities and a wizarding
+                    identity, such as a wand and a Hogwarts letter.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Is it safe to keep money in Gringotts Wizarding Bank?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Yes, Gringotts is extremely safe. Goblins run the bank, and each vault is protected by
+                    powerful enchantments, curses, and sometimes dragons. Only the rightful owner (or someone with their
+                    permission) can access a vault, making it one of the most secure places in the wizarding world to
+                    store money and valuables.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+
+
+    <!-- A div container with the cards ends here  -->
+  </main>
+  <!-- Main content ends here  -->
+</body>
+
+</html>

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Example</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+  <!-- Nav bar starts  here -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="Images/HARRY.png" width="30" height="24">
+      </a>
+      <a class="navbar-brand" href="#">Harry Potter</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="olli.html">Ollivander</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="grin.html">Gringotts</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+  <!-- Nav bar ends  here -->
+
+  <!-- main content starts  here -->
+  <main>
+
+    <!-- The Images carousel starts here -->
+
+    <div>
+      <img src="Images/Olll.jpg" class="d-block w-100 " height="500px" alt="...">
+
+    </div>
+
+    <!-- The Images carousel ends here -->
+
+    <!-- A div container with the cards starts here  -->
+    <div class="container mt-4">
+      <div class="row">
+        <!-- Card 1 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Vold.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Lord Voldmort Wand</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#LV">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="LV" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Tom Riddle </h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/TR.jpg">
+              <div class="modal-body">
+                Voldemort’s wand is made of yew and contains a phoenix-feather core, taken from the same phoenix as
+                Harry’s. Yew is a wood tied to both death and protection, perfectly reflecting Voldemort’s fixation on
+                immortality and his frightening magical ability. The phoenix feather inside, rare and independent,
+                grants the wand extraordinary potency—yet its twin connection with Harry’s creates unexpected limits,
+                symbolizing the intertwined destinies of the two wizards.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/HPW.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Harry Potter Wand</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#HP">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="HP" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Haryy Potter </h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/HHPP.jpg" >
+              <div class="modal-body">
+                Harry’s wand is made of holly and contains a phoenix-feather core, a rare pairing that mirrors the
+                courage and purity of heart he’s known for. The phoenix feather came from Fawkes, Dumbledore’s loyal
+                companion, creating an unusually strong bond between wand and wizard. Because phoenix feathers are
+                selective and capable of great power, Harry’s wand often responds to his instincts in moments of danger,
+                acting almost like a guardian in his hand.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Card 3 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/H.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Hermine Granger </h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#Hermine">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="Hermine" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Hermine Granger</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/HG.jpg" alt="">
+    
+              <div class="modal-body">
+                Hermione wields a vine-wood wand with a dragon-heartstring core, a fitting match for someone driven by
+                intellect, discipline, and determination. Dragon heartstring is known for producing bold, powerful
+                magic, and in Hermione’s capable hands it delivers precision and reliability. The combination of vine’s
+                sensitivity to a wizard’s inner nature and the fierce strength of dragon magic makes her wand
+                exceptionally attuned to her sharp mind and unwavering resolve.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Card 4 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Ron.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Ron Weasley</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#Ron">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="Ron" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Ron Weasley</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/RW.jpg" alt="">
+              <div class="modal-body">
+                Ron’s wand is crafted from willow and holds a unicorn-hair core, a pairing linked with dependable and
+                steady spellwork. Unicorn hair, known for its loyalty and consistent magic, complements Ron’s earnest
+                and big-hearted personality. While willow can be flexible and responsive, Ron’s wand truly shines as he
+                grows in confidence, proving that loyalty and bravery can be just as powerful as raw magical talent.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+      <div class="container mt-4"></div>
+      <div class="row">
+        <!-- Card 5 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Snape.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Severus Snape</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#Snape">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="Snape" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Severus Snape</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/Snapee.jpg" alt="">
+              <div class="modal-body">
+                Severus Snape’s wand is never described in the official Harry Potter canon, leaving its wood and core a
+                mystery. However, the wand he carries reflects the man himself—precise, controlled, and capable of
+                tremendous power when wielded with intention. Its design in the films, long and dark with subtle carved
+                details, mirrors Snape’s reserved nature and the quiet intensity of his magic. Though the wand’s
+                materials are unknown, its behavior suggests a tool perfectly matched to his mastery of potions,
+                defensive spells, and some of the most complex magic in the wizarding world, reinforcing the aura of
+                secrecy that surrounds him.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- Card 6 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Elder Wand.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Elder Wand</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#EW">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="EW" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/D.webp" alt="">
+              <div class="modal-body">
+                The Elder Wand, made of elder wood with a thestral-tail hair core, is one of the most powerful wands
+                ever created. It passes to whoever defeats its master and responds best to skill and intent. In
+                Dumbledore’s hands, it became a tool of wisdom and protection rather than domination.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <!-- Card 7 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Draco.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Draco Malfoy</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#DM">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="DM" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Draco Malfoy</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/DR.jpg" alt="">
+              <div class="modal-body">
+                Draco’s wand is made of hawthorn with a unicorn-hair core, a combination known for versatility and
+                sensitivity to the wielder’s nature. It suits his cunning and ambition, responding well when he is
+                focused or determined, though it can be less effective when his confidence wavers.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Card 8 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Black.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Sirius Black</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#SB">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="SB" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Sirius Black</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/Black.webp" alt="">
+              <div class="modal-body">
+                Sirius Black’s wand is described as being made of mahogany with a dragon-heartstring core, reflecting
+                his boldness, rebellious spirit, and strong magical ability. It is powerful and responsive, suited to
+                his dueling skills and fearless nature.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <div class="container mt-4">
+      <div class="row">
+        <!-- Card 9 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Mcg.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Minerva McGonagall</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#MM">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="MM" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Minerva McGonagall</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/MG.jpg" alt="">
+              <div class="modal-body">
+                McGonagall’s wand is made of fir with a dragon-heartstring core, perfectly matching her disciplined,
+                precise, and powerful magic. It excels at transfiguration and dueling, reflecting her skill, authority,
+                and unwavering focus.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <!-- Card 10 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Ginny.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Ginny Weasley</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#GW">
+                Learn More
+              </button>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="GW" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Ginny Weasley</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/Giny.webp" alt="">
+              <div class="modal-body">
+                Ginny’s wand is made of yew with a phoenix-feather core, a combination that supports strong, courageous,
+                and versatile magic. It reflects her fiery spirit, determination, and growing skill as a witch,
+                especially in dueling and spellcasting.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/rmous.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Remus Lupin</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#RL">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="RL" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Remus Lupin</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/R.webp" alt="">
+              <div class="modal-body">
+                Lupin’s wand is made of chestnut with a unicorn-hair core, suiting his calm, intelligent, and precise
+                magical style. It is reliable and well-balanced, reflecting his skill in defensive magic and his
+                careful, thoughtful nature.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Card 12 -->
+        <div class="col-md-3">
+          <div class="card" data-bs-theme="light">
+            <img src="Images/Luna.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Luna Lovegood</h5>
+              <br><br>
+              <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#lovegood">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal fade" id="lovegood" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+          aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="staticBackdropLabel">Luna Lovegood</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <img src="Images/LG.jpg" alt="">
+              <div class="modal-body">
+                Luna’s wand is made of woodbine with a unicorn-hair core, reflecting her whimsical, imaginative, and
+                intuitive nature. It responds well to creative and unconventional magic, perfectly matching her unique
+                personality.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Understood</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- A div container with the cards ends here  -->
+  </main>
+  <!-- Main content ends here  -->
+</body>
+
+</html>
